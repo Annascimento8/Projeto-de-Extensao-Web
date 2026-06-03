@@ -1,0 +1,17 @@
+Estrutura de pastas:
+projeto-crud
+	server.js
+	db.js
+	routes/
+		api.js
+	public/
+		index.html
+		app.js
+		style.css
+
+npm install express
+npm install mysql2
+opcional: npm install express mysql2
+
+npm install -g nodemon
+npx nodemon server.js

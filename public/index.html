@@ -93,7 +93,49 @@
             </div>
         </section>
 
+        <!-- FORMULÁRIO DE ATENDIMENTO -->
+        <section class="form-section" id="atendimento">
+
+            <h2>Solicitar Atendimento Anônimo</h2>
+
+            <form id="formulario">
+
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" required>
+
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" required>
+
+                <label for="violencia">Tipo de Violência:</label>
+                <select id="violencia" required>
+                    <option value="">Selecione</option>
+                    <option value="Fisica">Física</option>
+                    <option value="Psicologica">Psicológica</option>
+                    <option value="Sexual">Sexual</option>
+                    <option value="Patrimonial">Patrimonial</option>
+                    <option value="Moral">Moral</option>
+                </select>
+
+                <label for="descricao">Descrição:</label>
+                <textarea id="descricao"></textarea>
+
+                <label>Risco Imediato:</label>
+
+                <input type="radio" name="risco" value="Sim"> Sim
+                <input type="radio" name="risco" value="Nao"> Não
+
+                <br><br>
+
+                <button type="submit">Enviar Atendimento</button>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+        </section>
+
         <section class="summary-section">
+
             <article>
                 <h3>Contatos Emergenciais</h3>
                 <ul>
@@ -120,5 +162,6 @@
     <footer class="site-footer" id="contato">
         <p>© 2026 Espaço Renascer. Toda mulher merece recomeçar. 🩷</p>
     </footer>
+    <script src="app.js"></script>
 </body>
 </html>
